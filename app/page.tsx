@@ -1,7 +1,7 @@
 "use client";
 import Link from "next/link";
 import { useEffect, useState } from "react";
-import { useStore, Reveal, Counter, DishCard, DISHES, CATS, money } from "./lib";
+import { useStore, Reveal, DishCard, DISHES, CATS, money } from "./lib";
 
 const CAT_IMG: Record<string, string> = {
   starters: "/images/appetizer.jpg", mains: "/images/salmon.jpg", grill: "/images/skewers.jpg",
@@ -17,7 +17,6 @@ export default function Home() {
     return () => window.removeEventListener("scroll", f);
   }, []);
   const featured = [DISHES[9], DISHES[4], DISHES[12]];
-  const stats = [27, 30, 12400, 35];
   return <>
     <section className="hero">
       <div className="hero-bg"><img className="hero-img" src="/images/grillsteak.jpg" alt="Al Dar charcoal grill"
@@ -38,19 +37,10 @@ export default function Home() {
         <p>{t.dishTodayText} {money(29)}</p>
         <Link className="btn btn-silver" style={{ width: "100%", marginTop: 14, padding: 11 }} href="/dish/10">{t.orderNow}</Link>
       </div>
-      <div className="scroll-hint">{t.scrollHint}<br />⌄</div>
+      <div className="scroll-hint">{t.scrollHint}<br /></div>
     </section>
 
-    <div className="marquee" aria-hidden="true"><div className="marquee-track">
-      {[0, 1].map((k) => <span key={k} style={{ display: "flex", gap: 48 }}>
-        {t.marquee.map((x) => <span key={x}>✦ {x}</span>)}</span>)}
-    </div></div>
 
-    <section style={{ paddingBottom: 20 }}><div className="wrap"><div className="stats">
-      {stats.map((n, i) => <Reveal key={n} delay={i * 110}>
-        <div className="stat"><b><Counter to={n} suffix={t.stats[i][0]} /></b><span>{t.stats[i][1]}</span></div>
-      </Reveal>)}
-    </div></div></section>
 
     <section><div className="wrap">
       <Reveal><div className="sec-head">
@@ -69,7 +59,7 @@ export default function Home() {
       <Reveal><div className="sec-head">
         <span className="eyebrow">{t.featuredEyebrow}</span><h2>{t.featuredTitle}</h2><p>{t.featuredText}</p>
       </div></Reveal>
-      <div className="dishes">{featured.map((d, i) => <DishCard key={d.id} d={d} i={i} />)}</div>
+      <div className="dishes">{featured.map((d, i) => <DishCard key={d.id} d={d} i={i} home />)}</div>
       <div style={{ textAlign: "center", marginTop: 38 }}>
         <Link className="btn btn-primary" href="/menu">{t.viewFullMenu}</Link>
       </div>
@@ -79,7 +69,6 @@ export default function Home() {
       <div className="split">
         <Reveal variant="from-right"><div className="story-imgs">
           <img className="main-img" src="/images/chef.jpg" alt="Chef Samer" loading="lazy" />
-          <div className="exp-badge"><b>27</b>{t.yearsPassion}</div>
         </div></Reveal>
         <Reveal variant="from-left"><div>
           <span className="eyebrow">{t.storyEyebrow}</span>

@@ -2,7 +2,7 @@
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useState } from "react";
-import { useStore, Reveal, DishCard, DISHES, EXTRAS, REMOVALS, money } from "../../lib";
+import { useStore, Reveal, DishCard, DISHES, EXTRAS, REMOVALS, money, plainTag } from "../../lib";
 
 
 export default function DishClient({ params }: { params: { id: string } }) {
@@ -32,16 +32,16 @@ export default function DishClient({ params }: { params: { id: string } }) {
         <Reveal variant="from-right"><div className="story-imgs">
           <img className="main-img" src={dish.img} alt={dish.name[lang]} />
           <div className="badges" style={{ top: 18 }}>
-            {dish.tags.map((tag) => <span key={tag} className={`badge ${tag === "chef" ? "silver" : tag === "spicy" ? "hot" : ""}`}>{t.tags[tag]}</span>)}
+            {dish.tags.map((tag) => <span key={tag} className={`badge ${tag === "chef" ? "silver" : tag === "spicy" ? "hot" : ""}`}>{plainTag(t.tags[tag])}</span>)}
           </div>
         </div></Reveal>
         <Reveal variant="from-left"><div>
           <span className="eyebrow">{t.cats[dish.cat]}</span>
           <h2 style={{ fontSize: "clamp(2rem,4vw,3rem)", color: "#fff", margin: "10px 0" }}>{dish.name[lang]}</h2>
           <p>{dish.desc[lang]}</p>
-          <p className="ingredients">🧂 {t.ingredients}: {dish.ing[lang]}</p>
+          <p className="ingredients">{t.ingredients}: {dish.ing[lang]}</p>
           <div className="dish-meta">
-            <span>⭐ {dish.rating.toFixed(1)}</span><span>⏱️ {dish.mins} {t.mins}</span><span>🔥 {dish.kcal} {t.kcal}</span>
+            <span>{dish.rating.toFixed(1)} / 5</span><span> {dish.mins} {t.mins}</span><span> {dish.kcal} {t.kcal}</span>
             <span className="price">{money(dish.price)} <small>{t.perDish}</small></span>
           </div>
           {dish.doneness && <div className="opt-group"><h4>{t.doneness}</h4>
@@ -70,7 +70,7 @@ export default function DishClient({ params }: { params: { id: string } }) {
             <button className="btn btn-primary" style={{ flex: 1, minWidth: 200 }} onClick={() => add(true)}>
               {t.addToCart(money(unit * qty))}</button>
             <button className="icon-btn" aria-label={t.favTitle} onClick={() => toggleFav(dish)}>
-              {favs.includes(dish.id) ? "❤️" : "🤍"}</button>
+              <svg className="svg-ico" viewBox="0 0 24 24" fill={favs.includes(dish.id)?"currentColor":"none"} stroke="currentColor" strokeWidth="1.8" aria-hidden="true"><path d="M12 20s-7-4.6-9-9a5 5 0 0 1 9-3 5 5 0 0 1 9 3c-2 4.4-9 9-9 9z"/></svg></button>
           </div>
         </div></Reveal>
       </div>

@@ -170,9 +170,9 @@ export const REVIEWS = [
 ];
 export const TIMES = ["12:00","13:00","14:00","16:00","18:00","19:00","20:00","21:00","22:00","23:00"];
 export const AREAS = [
-  { key:"hall", ico:"🛋️", name:{en:"Indoor Hall",ar:"صالة داخلية"}, hint:{en:"Warm burgundy ambience",ar:"أجواء خمرية دافئة"} },
-  { key:"terrace", ico:"🌙", name:{en:"Outdoor Terrace",ar:"شرفة خارجية"}, hint:{en:"Fresh air & a view",ar:"هواء طلق وإطلالة"} },
-  { key:"family", ico:"👨‍👩‍👧‍👦", name:{en:"Private Family Lounge",ar:"جلسة عائلية خاصة"}, hint:{en:"Complete privacy",ar:"خصوصية كاملة"} },
+  { key:"hall", ico:"", name:{en:"Indoor Hall",ar:"صالة داخلية"}, hint:{en:"Warm burgundy ambience",ar:"أجواء خمرية دافئة"} },
+  { key:"terrace", ico:"", name:{en:"Outdoor Terrace",ar:"شرفة خارجية"}, hint:{en:"Fresh air & a view",ar:"هواء طلق وإطلالة"} },
+  { key:"family", ico:"", name:{en:"Private Family Lounge",ar:"جلسة عائلية خاصة"}, hint:{en:"Complete privacy",ar:"خصوصية كاملة"} },
 ];
 
 /* ================= i18n ================= */
@@ -183,91 +183,91 @@ export const T = {
     favTitle:"My favourites", cartTitle:"Order cart",
     heroEyebrow:"Welcome to the house of hospitality & flavour",
     heroTitleA:"Where stories are told", heroTitleB:"around a burgundy table",
-    heroText:"At Al Dar we blend the soul of Eastern cuisine with refined global touches, serving dishes prepared with passion over a gentle fire, in warm evening ambience worthy of your finest memories.",
-    browseMenu:"🍽️ Browse the Menu", bookNow:"📅 Book Your Table",
-    heroMeta:["⭐ 4.9 from 2,400+ reviews","🕐 Daily 12 pm – 12 am","🚀 Delivery in 35 minutes"],
+    heroText:"Eastern flavours, charcoal grills and warm burgundy evenings — since 1998.",
+    browseMenu:" Browse the Menu", bookNow:" Book Your Table",
+    heroMeta:[" 4.9 from 2,400+ reviews"," Daily 12 pm – 12 am"," Delivery in 35 minutes"],
     dishToday:"Dish of the Day: Mixed Grill", dishTodayText:"Charcoal skewers in our secret marinade since 1998 — only",
     orderNow:"Order Now", scrollHint:"Scroll to discover Al Dar",
     marquee:["Oak-charcoal grills","Fresh ingredients daily","Terrace with a view","House desserts","Specialty coffee","Private family lounges","Fast, hot delivery"],
     stats:[[" years","of authentic hospitality"],[" dishes","on our seasonal menu"],["+","happy guests every year"],[" min","average delivery time"]],
-    featuredEyebrow:"Guest favourites", featuredTitle:"Most loved at Al Dar", featuredText:"A first taste of the house — open any dish to make it your own.", viewFullMenu:"View the full menu →",
+    featuredEyebrow:"Guest favourites", featuredTitle:"Most loved at Al Dar", featuredText:"Our guests' favourites.", viewFullMenu:"View the full menu →",
     menuEyebrow:"Our Menu", menuTitle:"Flavours like home… fit for royalty",
-    menuText:"Thirty carefully chosen dishes, from refreshing starters to charcoal grills and house desserts. Open any dish to customise it.",
+    menuText:"30 dishes. Pick one, make it yours, order in minutes.",
     cats:{starters:"Starters",mains:"Main Courses",grill:"From the Grill",desserts:"Desserts",drinks:"Drinks"},
-    tags:{popular:"🔥 Most Ordered",spicy:"🌶️ Spicy",veg:"🌿 Vegetarian",chef:"👨‍🍳 Chef's Choice"},
-    all:"All", searchPh:"Search a dish or ingredient…",
+    tags:{popular:" Most Ordered",spicy:" Spicy",veg:" Vegetarian",chef:" Chef's Choice"},
+    all:"All", browseMenuPlain:"Browse the Menu", maxPrice:"Max price $", apply:"Search", searchPh:"Search a dish or ingredient…",
     sort:{featured:"Sort: Featured",rating:"Top rated",asc:"Price: low to high",desc:"Price: high to low"},
     noDishes:"No matching dishes", noDishesText:"Try changing your search or filters.", resetFilters:"Reset filters",
     perDish:"/ dish", mins:"min", kcal:"kcal", quickAdd:"Quick add +", customise:"Customise", details:"View dish",
-    added:(n:string)=>`“${n}” added to your cart 🍽️`, favAdded:(n:string)=>`“${n}” added to favourites ❤️`,
+    added:(n:string)=>`“${n}” added to your cart `, favAdded:(n:string)=>`“${n}” added to favourites `,
     favRemoved:(n:string)=>`“${n}” removed from favourites`,
-    favCount:(n:number)=>`You have ${n} favourite dish${n>1?"es":""} ❤️`, favEmpty:"No favourites yet — tap the heart on any dish",
+    favCount:(n:number)=>`You have ${n} favourite dish${n>1?"es":""} `, favEmpty:"No favourites yet — tap the heart on any dish",
     storyEyebrow:"Our Story", storyTitleA:"We began with one small table…", storyTitleB:"and became a house for everyone",
-    storyP1:"In 1998, Hajj Abu Samer opened a small kitchen in our old neighbourhood with recipes inherited from his mother and a single charcoal oven. Today Chef Samer leads Al Dar with the same spirit: fresh ingredients every morning, spices ground in-house, and every plate served as if for our own family.",
+    storyP1:"Hajj Abu Samer opened our first small kitchen in 1998. Today Chef Samer cooks with the same spirit: fresh ingredients, house-ground spices, food made for family.",
     storyQuote:"“A successful dish here is not measured by its ingredients, but by the smile it draws on our guest's face.” — Chef Samer",
-    features:[["🌿 Local ingredients","Vegetables and meats from nearby farms, arriving at dawn."],["🔥 Oak charcoal","Our grills burn natural charcoal for an unforgettable flavour."],["👨‍🍳 Open kitchen","Watch your dish being prepared before your eyes."],["🎉 Special occasions","Family lounges and birthdays arranged to perfection."]],
-    liveIt:"Experience it yourself 📅", yearsPassion:"years of passion",
-    galleryEyebrow:"The House Gallery", galleryTitle:"Ambience that whets the appetite", galleryText:"Tap any photo to enlarge it and browse the restaurant and dishes.",
+    features:[[" Local ingredients","Vegetables and meats from nearby farms, arriving at dawn."],[" Oak charcoal","Our grills burn natural charcoal for an unforgettable flavour."],[" Open kitchen","Watch your dish being prepared before your eyes."],[" Special occasions","Family lounges and birthdays arranged to perfection."]],
+    liveIt:"Experience it yourself ", yearsPassion:"years of passion",
+    galleryEyebrow:"The House Gallery", galleryTitle:"Ambience that whets the appetite", galleryText:"Tap a photo to enlarge it.",
     reserveEyebrow:"Table Reservations", reserveTitle:"Your table awaits at Al Dar",
-    reserveText:"Choose the date, time and seating area, and we will prepare everything before you arrive. Your booking is saved in your dashboard.",
-    date:"📅 Date *", time:"🕐 Time *", guests:"👥 Guests *", guestWord:(n:number)=>n===1?"guest":"guests",
-    resName:"👤 Reservation name *", resNamePh:"e.g. Sara Al-Otaibi", seating:"📍 Seating area *", phone:"📞 Phone number *",
-    confirmRes:"Confirm reservation ✓", errDate:"Choose a date from today onwards", errResName:"Enter the reservation name",
+    reserveText:"Pick a date and time. We will have your table ready.",
+    date:" Date *", time:" Time *", guests:" Guests *", guestWord:(n:number)=>n===1?"guest":"guests",
+    resName:" Reservation name *", resNamePh:"e.g. Sara Al-Otaibi", seating:" Seating area *", phone:" Phone number *",
+    confirmRes:"Confirm reservation ", errDate:"Choose a date from today onwards", errResName:"Enter the reservation name",
     errPhone:"Enter a valid phone number (at least 8 digits)",
-    resConfirmed:(n:string)=>`🎉 Your table is confirmed, ${n}!`, confCode:"Confirmation code",
+    resConfirmed:(n:string)=>` Your table is confirmed, ${n}!`, confCode:"Confirmation code",
     cDate:"Date", cTime:"Time", cGuests:"Guests", cArea:"Seating",
-    resSaved:"Your booking is saved under My Reservations in the dashboard, where you can cancel it anytime. See you soon at Al Dar 🌹",
-    resToast:"Reservation confirmed 🎉 See you soon at Al Dar", viewDash:"Open dashboard",
+    resSaved:"Your booking is saved under My Reservations in the dashboard, where you can cancel it anytime. See you soon at Al Dar ",
+    resToast:"Reservation confirmed  See you soon at Al Dar", viewDash:"Open dashboard",
     dashEyebrow:"Dashboard", dashTitle:"Your orders & reservations in one place",
-    dashText:"Track your order live, and review or cancel your bookings with one tap. Everything is stored on your device.",
-    myOrders:"🧺 My Orders", myRes:"📅 My Reservations",
+    dashText:"Your orders and bookings, in one place.",
+    myOrders:" My Orders", myRes:" My Reservations",
     ordersCount:(n:number)=>n?`You have ${n} saved order${n>1?"s":""}`:"No orders yet",
     resCount:(n:number)=>n?`You have ${n} saved reservation${n>1?"s":""}`:"No reservations yet",
     noOrders:"You have not ordered yet. Browse the menu and pick a favourite.",
     noRes:"No reservations yet. Book a table for an unforgettable evening.", bookTable:"Book a table",
     stages:["Received","Preparing","On its way"], stagesPickup:["Received","Preparing","Ready for pickup"],
-    deliveryTo:"🚀 Delivery", pickupFrom:"🏠 Pickup", totalWord:"Total",
-    liveTrack:"Live tracking", reorder:"Order again", confirmedPill:"Confirmed ✓", cancelRes:"Cancel reservation",
-    resCancelled:"Reservation cancelled. We hope to see you another time 🌹", guestsWord:"guests",
+    deliveryTo:" Delivery", pickupFrom:" Pickup", totalWord:"Total",
+    liveTrack:"Live tracking", reorder:"Order again", confirmedPill:"Confirmed ", cancelRes:"Cancel reservation",
+    resCancelled:"Reservation cancelled. We hope to see you another time ", guestsWord:"guests",
     reviewsEyebrow:"Guest Reviews", reviewsTitle:"What our guests say",
     contactEyebrow:"Contact Us", contactTitle:"Visit us… or let us come to you",
-    contactText:"Opening hours, contact details and a message form that works instantly.",
+    contactText:"Hours, address and a quick message form.",
     address:"Address", addressVal:"12 Jasmine Street, Old Hospitality District",
     hours:"Opening hours", hoursVal:"Daily: 12:00 pm – 12:00 am\nFriday: 1:00 pm – 1:00 am",
     phoneLabel:"Phone & reservations", emailLabel:"Email", mapLabel:"Al Dar — Jasmine Street",
-    sendMsg:"✉️ Send us a message", yourName:"Name *", yourNamePh:"Your name", email:"Email *", subject:"Subject",
+    sendMsg:" Send us a message", yourName:"Name *", yourNamePh:"Your name", email:"Email *", subject:"Subject",
     subjects:["General enquiry","Private event booking","Feedback on an order","Careers"],
-    message:"Your message *", msgPh:"How can we help?", sendBtn:"Send message 📩",
+    message:"Your message *", msgPh:"How can we help?", sendBtn:"Send message ",
     errName:"Enter your name", errEmail:"Enter a valid email address", errMsg:"Write your message (at least 5 characters)",
-    msgSent:"Your message reached us 📩 We will reply during opening hours",
-    footerAbout:"The house of hospitality and flavour since 1998. Eastern dishes with global touches, in warm burgundy ambience worthy of your finest moments.",
+    msgSent:"Your message reached us  We will reply during opening hours",
+    footerAbout:"Eastern flavours in warm burgundy ambience, since 1998.",
     quickLinks:"Quick links", infoLinks:"Good to know",
     policies:["Delivery policy","Cancellation & refunds","Frequently asked questions","Privacy & data"],
     newsletter:"The Al Dar newsletter", newsletterText:"Subscribe for the seasonal menu and special evening offers.",
-    emailPh:"Your email address", subscribe:"Subscribe", subscribed:"Subscribed to the Al Dar newsletter 🎉 Welcome to the family",
-    hoursShort:"🕐 Daily 12 pm – 12 am", rights:"Al Dar Restaurant — All rights reserved",
+    emailPh:"Your email address", subscribe:"Subscribe", subscribed:"Subscribed to the Al Dar newsletter  Welcome to the family",
+    hoursShort:" Daily 12 pm – 12 am", rights:"Al Dar Restaurant — All rights reserved",
     crafted:"Crafted with passion by Al-Mu'tasim | Mister Code",
     socialToast:(n:string)=>`Follow us on ${n}: @aldar.restaurant`,
     cartPageTitle:"Your Order Cart", cartEmpty:"Your cart is empty", cartEmptyText:"Add dishes from the menu to start your order.",
-    delivery:"🚀 Home delivery", pickup:"🏠 Pickup from branch",
-    freeDel:"🎉 Congratulations! Delivery is free for your order",
+    delivery:" Home delivery", pickup:" Pickup from branch",
+    freeDel:" Congratulations! Delivery is free for your order",
     addForFree:(m:string)=>`Add ${m} more for free delivery`,
-    remove:"🗑️ Remove", clearCart:"Clear the whole cart", cartCleared:"Cart cleared", removed:(n:string)=>`“${n}” removed from cart`,
-    subtotal:"Subtotal", deliveryFee:"Delivery fee", pickupFee:"Branch pickup", free:"Free 🎉", grandTotal:"Grand total",
+    remove:" Remove", clearCart:"Clear the whole cart", cartCleared:"Cart cleared", removed:(n:string)=>`“${n}” removed from cart`,
+    subtotal:"Subtotal", deliveryFee:"Delivery fee", pickupFee:"Branch pickup", free:"Free ", grandTotal:"Grand total",
     toCheckout:"Proceed to checkout →", continueMenu:"← Continue browsing",
     checkoutTitle:"Checkout", fullName:"Full name *", fullNamePh:"e.g. Ahmed Al-Shami",
     phoneNum:"Phone number *", delAddress:"Delivery address *", delAddressPh:"District, street, building, landmark…",
     payment:"Payment method", payments:["Cash on delivery","Card on delivery","Online card (demo)"],
-    etaDel:"⏱️ Estimated delivery within 35 minutes of confirmation.", etaPick:"⏱️ Your order will be ready for pickup within 20 minutes.",
-    errFullName:"Enter your full name", errAddress:"Enter your full delivery address", fixFields:"Please complete the required fields ⚠️",
-    back:"Back", confirmOrder:(m:string)=>`Confirm order ${m} ✓`, orderSummary:"Order summary",
+    etaDel:" Estimated delivery within 35 minutes of confirmation.", etaPick:" Your order will be ready for pickup within 20 minutes.",
+    errFullName:"Enter your full name", errAddress:"Enter your full delivery address", fixFields:"Please complete the required fields ",
+    back:"Back", confirmOrder:(m:string)=>`Confirm order ${m} `, orderSummary:"Order summary",
     trackTitle:"Order Tracking", thanksOrder:"Thank you! We received your order",
     onWay:"Your order is on its way!", readyPickup:"Your order is ready for pickup!",
-    orderNo:"Order number", trackNote:"The status advances automatically here and in your dashboard — wait a few seconds and watch 👀",
-    openDash:"📊 Open dashboard", noOrderTrack:"No order to track yet", noOrderTrackText:"Place an order first, then follow it here live.",
-    dishBack:"← Back to menu", ingredients:"Ingredients", doneness:"🥩 Doneness",
-    donenessOpts:["Medium rare","Medium","Well done"], extras:"➕ Make it yours", removals:"🚫 Remove ingredients",
-    kitchenNote:"📝 Special notes for the kitchen", kitchenNotePh:"e.g. sauce on the side, extra bread, sesame allergy…",
+    orderNo:"Order number", trackNote:"The status advances automatically here and in your dashboard — wait a few seconds and watch ",
+    openDash:" Open dashboard", noOrderTrack:"No order to track yet", noOrderTrackText:"Place an order first, then follow it here live.",
+    dishBack:"← Back to menu", ingredients:"Ingredients", doneness:" Doneness",
+    donenessOpts:["Medium rare","Medium","Well done"], extras:" Make it yours", removals:" Remove ingredients",
+    kitchenNote:" Special notes for the kitchen", kitchenNotePh:"e.g. sauce on the side, extra bread, sesame allergy…",
     addToCart:(m:string)=>`Add to cart — ${m}`, basePrep:"Classic preparation", related:"You may also love",
     favPageTitle:"My Favourites", favPageText:"Your beloved dishes, saved on this device.",
     faqEyebrow:"Help Centre", faqTitle:"Frequently asked questions & policies",
@@ -279,13 +279,13 @@ export const T = {
       "Your data (cart, favourites, orders, reservations and language) is stored locally in your browser only and is never sent to a server. You can delete it anytime by clearing your browser data.",
     ],
     home:"Home",
-    allDishes:"All Dishes", exploreCats:"Explore our menu", exploreText:"Five kitchens in one house — choose a section and order from it.",
-    aboutTeaserTitle:"A house built on hospitality", aboutTeaserText:"Since 1998, Al Dar has served Eastern flavours with global touches in warm burgundy ambience. Read our story and meet the chef.",
-    readStory:"Read our story", reserveCtaTitle:"An evening at Al Dar awaits", reserveCtaText:"Book your table in under a minute — hall, terrace or private family lounge.",
-    loginTitle:"Welcome back", loginText:"Log in to order faster and keep your orders and reservations in one place. Demo login — stored only on your device.",
+    allDishes:"All Dishes", exploreCats:"Explore our menu", exploreText:"Choose a section.",
+    aboutTeaserTitle:"A house built on hospitality", aboutTeaserText:"A family kitchen since 1998, led today by Chef Samer.",
+    readStory:"Read our story", reserveCtaTitle:"An evening at Al Dar awaits", reserveCtaText:"Hall, terrace or family lounge — booked in a minute.",
+    loginTitle:"Welcome back", loginText:"Log in for faster ordering. Demo login, stored on your device.",
     loginBtn:"Log in", logout:"Log out", password:"Password *", passwordPh:"At least 4 characters",
-    errPassword:"Enter a password of at least 4 characters", loggedInAs:(n:string)=>`Logged in as ${n} 👋`,
-    loginToast:(n:string)=>`Welcome, ${n} 🎉 You are logged in`, logoutToast:"Logged out. See you soon 🌹",
+    errPassword:"Enter a password of at least 4 characters", loggedInAs:(n:string)=>`Logged in as ${n} `,
+    loginToast:(n:string)=>`Welcome, ${n}  You are logged in`, logoutToast:"Logged out. See you soon ",
     guestNote:"No account? You can always check out as a guest.", continueGuest:"Continue as guest",
     signedInNote:(n:string)=>`You are ordering as ${n}. Your details are pre-filled.`,
     orWord:"or", loginForFaster:"Log in for faster checkout", myAccount:"My account",
@@ -318,91 +318,91 @@ export const T = {
     favTitle:"أطباقي المفضلة", cartTitle:"سلة الطلبات",
     heroEyebrow:"أهلاً بك في دار الضيافة والنكهات",
     heroTitleA:"حيث تُروى الحكايات", heroTitleB:"على مائدةٍ خمرية",
-    heroText:"في مطعم الدار نمزج عبق المطبخ الشرقي بلمسات عالمية راقية، ونقدّم أطباقاً تُحضَّر بشغف على نار هادئة، في أجواء ليلية دافئة تليق بذكرياتك الأجمل.",
-    browseMenu:"🍽️ تصفح القائمة", bookNow:"📅 احجز طاولتك الآن",
-    heroMeta:["⭐ 4.9 من أكثر من 2,400 تقييم","🕐 يومياً 12 ظهراً – 12 منتصف الليل","🚀 توصيل خلال 35 دقيقة"],
+    heroText:"نكهات شرقية ومشويات على الفحم وأمسيات خمرية دافئة — منذ 1998.",
+    browseMenu:" تصفح القائمة", bookNow:" احجز طاولتك الآن",
+    heroMeta:[" 4.9 من أكثر من 2,400 تقييم"," يومياً 12 ظهراً – 12 منتصف الليل"," توصيل خلال 35 دقيقة"],
     dishToday:"طبق اليوم: مشاوي الدار", dishTodayText:"تشكيلة أسياخ على فحم البلوط بخلطة سرية منذ 1998 — فقط",
     orderNow:"اطلبه الآن", scrollHint:"مرّر للأسفل لاكتشاف الدار",
     marquee:["مشويات على فحم البلوط","مكونات طازجة يومياً","شرفة بإطلالة ساحرة","حلويات منزلية","قهوة مختصة","جلسات عائلية خاصة","توصيل سريع وساخن"],
     stats:[[" عاماً","من الضيافة الأصيلة"],[" طبقاً","في قائمتنا الموسمية"],["+","ضيف سعيد كل عام"],[" دقيقة","متوسط زمن التوصيل"]],
-    featuredEyebrow:"مفضلات الضيوف", featuredTitle:"الأكثر حباً في الدار", featuredText:"تذوّق أول من الدار — افتح أي طبق وخصّصه على ذوقك.", viewFullMenu:"شاهد القائمة الكاملة ←",
+    featuredEyebrow:"مفضلات الضيوف", featuredTitle:"الأكثر حباً في الدار", featuredText:"الأكثر طلباً عند ضيوفنا.", viewFullMenu:"شاهد القائمة الكاملة ←",
     menuEyebrow:"قائمة الطعام", menuTitle:"نكهات تُشبه البيت… وتليق بالملوك",
-    menuText:"ثلاثون طبقاً مختاراً بعناية، من المقبلات المنعشة إلى المشويات على الفحم والحلويات المنزلية. افتح أي طبق لتخصيصه.",
+    menuText:"30 طبقاً. اختر طبقك، خصّصه، واطلب بدقائق.",
     cats:{starters:"المقبلات",mains:"الأطباق الرئيسية",grill:"المشويات",desserts:"الحلويات",drinks:"المشروبات"},
-    tags:{popular:"🔥 الأكثر طلباً",spicy:"🌶️ حار",veg:"🌿 نباتي",chef:"👨‍🍳 اختيار الشيف"},
-    all:"الكل", searchPh:"ابحث عن طبق أو مكوّن…",
+    tags:{popular:" الأكثر طلباً",spicy:" حار",veg:" نباتي",chef:" اختيار الشيف"},
+    all:"الكل", browseMenuPlain:"تصفح القائمة", maxPrice:"أقصى سعر $", apply:"بحث", searchPh:"ابحث عن طبق أو مكوّن…",
     sort:{featured:"الترتيب: المميز أولاً",rating:"الأعلى تقييماً",asc:"السعر: من الأقل",desc:"السعر: من الأعلى"},
     noDishes:"لا توجد أطباق مطابقة", noDishesText:"جرّب تغيير كلمة البحث أو الفلتر.", resetFilters:"إعادة تعيين الفلاتر",
     perDish:"/ طبق", mins:"دقيقة", kcal:"سعرة", quickAdd:"إضافة سريعة +", customise:"تخصيص الطبق", details:"عرض الطبق",
-    added:(n:string)=>`أُضيف «${n}» إلى سلة الطلبات 🍽️`, favAdded:(n:string)=>`أُضيف «${n}» إلى المفضلة ❤️`,
+    added:(n:string)=>`أُضيف «${n}» إلى سلة الطلبات `, favAdded:(n:string)=>`أُضيف «${n}» إلى المفضلة `,
     favRemoved:(n:string)=>`أُزيل «${n}» من المفضلة`,
-    favCount:(n:number)=>`عندك ${n} طبق في المفضلة ❤️`, favEmpty:"المفضلة فارغة بعد — اضغط قلب أي طبق",
+    favCount:(n:number)=>`عندك ${n} طبق في المفضلة `, favEmpty:"المفضلة فارغة بعد — اضغط قلب أي طبق",
     storyEyebrow:"قصتنا", storyTitleA:"بدأنا بمائدة صغيرة…", storyTitleB:"وصرنا داراً للجميع",
-    storyP1:"عام 1998 افتتح الحاج أبو سامر مطبخاً صغيراً بحيّنا القديم، بوصفات ورثها عن والدته وفرن فحم واحد. اليوم يقود الشيف سامر الدار بروح الأب نفسها: مكونات طازجة كل صباح، بهارات تُطحن في المطعم، وطبق يُقدَّم كما لو كان لعائلتنا.",
+    storyP1:"افتتح الحاج أبو سامر مطبخنا الأول عام 1998. واليوم يطبخ الشيف سامر بالروح نفسها: مكونات طازجة وبهارات تُطحن عندنا وطعام كأنه للعائلة.",
     storyQuote:"«الطبق الناجح عندنا لا يُقاس بمكوناته، بل بالابتسامة التي يرسمها على وجه ضيفنا.» — الشيف سامر",
-    features:[["🌿 مكونات محلية","خضار ولحوم من مزارع قريبة تصلنا فجر كل يوم."],["🔥 فحم البلوط","مشوياتنا على فحم طبيعي يمنحها نكهة لا تُنسى."],["👨‍🍳 مطبخ مفتوح","شاهد طبقك يُحضَّر أمامك لحظة بلحظة."],["🎉 مناسبات خاصة","جلسات عائلية وأعياد ميلاد بترتيب يليق بكم."]],
-    liveIt:"عِش التجربة بنفسك 📅", yearsPassion:"عاماً من الشغف",
-    galleryEyebrow:"معرض الدار", galleryTitle:"أجواء تفتح الشهية قبل الطبق", galleryText:"اضغط أي صورة لتكبيرها والتنقل بين لقطات المطعم والأطباق.",
+    features:[[" مكونات محلية","خضار ولحوم من مزارع قريبة تصلنا فجر كل يوم."],[" فحم البلوط","مشوياتنا على فحم طبيعي يمنحها نكهة لا تُنسى."],[" مطبخ مفتوح","شاهد طبقك يُحضَّر أمامك لحظة بلحظة."],[" مناسبات خاصة","جلسات عائلية وأعياد ميلاد بترتيب يليق بكم."]],
+    liveIt:"عِش التجربة بنفسك ", yearsPassion:"عاماً من الشغف",
+    galleryEyebrow:"معرض الدار", galleryTitle:"أجواء تفتح الشهية قبل الطبق", galleryText:"اضغط الصورة لتكبيرها.",
     reserveEyebrow:"حجز الطاولات", reserveTitle:"طاولتك بانتظارك في الدار",
-    reserveText:"اختر التاريخ والوقت ومكان الجلوس، وسنجهّز لك كل شيء قبل وصولك. حجزك يُحفظ في لوحة المتابعة.",
-    date:"📅 التاريخ *", time:"🕐 الوقت *", guests:"👥 عدد الأشخاص *", guestWord:(n:number)=>n===1?"شخص":n===2?"شخصان":"أشخاص",
-    resName:"👤 اسم صاحب الحجز *", resNamePh:"مثال: سارة العتيبي", seating:"📍 مكان الجلوس *", phone:"📞 رقم الهاتف *",
-    confirmRes:"تأكيد الحجز ✓", errDate:"اختر تاريخاً من اليوم فصاعداً", errResName:"أدخل اسم صاحب الحجز",
+    reserveText:"اختر التاريخ والوقت، وطاولتك بتكون جاهزة.",
+    date:" التاريخ *", time:" الوقت *", guests:" عدد الأشخاص *", guestWord:(n:number)=>n===1?"شخص":n===2?"شخصان":"أشخاص",
+    resName:" اسم صاحب الحجز *", resNamePh:"مثال: سارة العتيبي", seating:" مكان الجلوس *", phone:" رقم الهاتف *",
+    confirmRes:"تأكيد الحجز ", errDate:"اختر تاريخاً من اليوم فصاعداً", errResName:"أدخل اسم صاحب الحجز",
     errPhone:"أدخل رقم هاتف صحيحاً (8 أرقام على الأقل)",
-    resConfirmed:(n:string)=>`🎉 تم تأكيد حجزك يا ${n}!`, confCode:"رقم التأكيد",
+    resConfirmed:(n:string)=>` تم تأكيد حجزك يا ${n}!`, confCode:"رقم التأكيد",
     cDate:"التاريخ", cTime:"الوقت", cGuests:"الأشخاص", cArea:"مكان الجلوس",
-    resSaved:"حجزك محفوظ في «حجوزاتي» بلوحة المتابعة، ويمكنك إلغاؤه من هناك في أي وقت. نراك قريباً في الدار 🌹",
-    resToast:"تم تأكيد حجزك بنجاح 🎉 نراك قريباً في الدار", viewDash:"فتح لوحة المتابعة",
+    resSaved:"حجزك محفوظ في «حجوزاتي» بلوحة المتابعة، ويمكنك إلغاؤه من هناك في أي وقت. نراك قريباً في الدار ",
+    resToast:"تم تأكيد حجزك بنجاح  نراك قريباً في الدار", viewDash:"فتح لوحة المتابعة",
     dashEyebrow:"لوحة المتابعة", dashTitle:"طلباتك وحجوزاتك في مكان واحد",
-    dashText:"تابع حالة طلبك لحظة بلحظة، وراجع حجوزاتك أو ألغِها بضغطة واحدة. كل شيء محفوظ على جهازك.",
-    myOrders:"🧺 طلباتي", myRes:"📅 حجوزاتي",
+    dashText:"طلباتك وحجوزاتك بمكان واحد.",
+    myOrders:" طلباتي", myRes:" حجوزاتي",
     ordersCount:(n:number)=>n?`لديك ${n} طلب محفوظ`:"لا توجد طلبات بعد",
     resCount:(n:number)=>n?`لديك ${n} حجز محفوظ`:"لا توجد حجوزات بعد",
     noOrders:"لم تطلب بعد. تصفح القائمة واختر طبقك المفضل.",
     noRes:"لا حجوزات حالياً. احجز طاولتك لأمسية لا تُنسى.", bookTable:"احجز طاولة",
     stages:["تم الاستلام","جاري التحضير","في الطريق إليك"], stagesPickup:["تم الاستلام","جاري التحضير","جاهز للاستلام"],
-    deliveryTo:"🚀 توصيل للمنزل", pickupFrom:"🏠 استلام من الفرع", totalWord:"المجموع",
-    liveTrack:"تتبّع مباشر", reorder:"إعادة الطلب", confirmedPill:"مؤكد ✓", cancelRes:"إلغاء الحجز",
-    resCancelled:"تم إلغاء الحجز. نتمنى رؤيتك في وقت آخر 🌹", guestsWord:"أشخاص",
+    deliveryTo:" توصيل للمنزل", pickupFrom:" استلام من الفرع", totalWord:"المجموع",
+    liveTrack:"تتبّع مباشر", reorder:"إعادة الطلب", confirmedPill:"مؤكد ", cancelRes:"إلغاء الحجز",
+    resCancelled:"تم إلغاء الحجز. نتمنى رؤيتك في وقت آخر ", guestsWord:"أشخاص",
     reviewsEyebrow:"آراء ضيوفنا", reviewsTitle:"ماذا يقول أهل الدار؟",
     contactEyebrow:"تواصل معنا", contactTitle:"زرنا… أو دعنا نصل إليك",
-    contactText:"ساعات العمل ومعلومات التواصل ونموذج رسائل يعمل فوراً داخل الموقع.",
+    contactText:"العنوان وساعات العمل ونموذج رسالة سريع.",
     address:"العنوان", addressVal:"شارع الياسمين 12، حي الضيافة القديم",
     hours:"ساعات العمل", hoursVal:"يومياً: 12:00 ظهراً – 12:00 منتصف الليل\nالجمعة: 1:00 ظهراً – 1:00 فجراً",
     phoneLabel:"الهاتف والحجوزات", emailLabel:"البريد الإلكتروني", mapLabel:"مطعم الدار — شارع الياسمين",
-    sendMsg:"✉️ أرسل لنا رسالة", yourName:"الاسم *", yourNamePh:"اسمك الكريم", email:"البريد الإلكتروني *", subject:"الموضوع",
+    sendMsg:" أرسل لنا رسالة", yourName:"الاسم *", yourNamePh:"اسمك الكريم", email:"البريد الإلكتروني *", subject:"الموضوع",
     subjects:["استفسار عام","حجز مناسبة خاصة","ملاحظة على طلب","فرص عمل"],
-    message:"رسالتك *", msgPh:"كيف نقدر نخدمك؟", sendBtn:"إرسال الرسالة 📩",
+    message:"رسالتك *", msgPh:"كيف نقدر نخدمك؟", sendBtn:"إرسال الرسالة ",
     errName:"أدخل اسمك", errEmail:"أدخل بريداً إلكترونياً صحيحاً", errMsg:"اكتب رسالتك (5 أحرف على الأقل)",
-    msgSent:"وصلتنا رسالتك 📩 سنرد عليك خلال ساعات العمل",
-    footerAbout:"دار الضيافة والنكهات منذ 1998. أطباق شرقية بلمسات عالمية، في أجواء خمرية دافئة تليق بأجمل لحظاتكم.",
+    msgSent:"وصلتنا رسالتك  سنرد عليك خلال ساعات العمل",
+    footerAbout:"نكهات شرقية بأجواء خمرية دافئة، منذ 1998.",
     quickLinks:"روابط سريعة", infoLinks:"معلومات تهمك",
     policies:["سياسة التوصيل","سياسة الإلغاء والاسترجاع","الأسئلة الشائعة","الخصوصية والبيانات"],
     newsletter:"نشرة الدار البريدية", newsletterText:"اشترك ليصلك جديد القائمة الموسمية وعروض الأمسيات الخاصة.",
-    emailPh:"بريدك الإلكتروني", subscribe:"اشترك", subscribed:"تم الاشتراك في نشرة الدار 🎉 أهلاً بك بين أهلنا",
-    hoursShort:"🕐 يومياً 12 ظهراً – 12 منتصف الليل", rights:"مطعم الدار — جميع الحقوق محفوظة",
+    emailPh:"بريدك الإلكتروني", subscribe:"اشترك", subscribed:"تم الاشتراك في نشرة الدار  أهلاً بك بين أهلنا",
+    hoursShort:" يومياً 12 ظهراً – 12 منتصف الليل", rights:"مطعم الدار — جميع الحقوق محفوظة",
     crafted:"صُنع بشغف بواسطة المعتصم بالله | Mister Code",
     socialToast:(n:string)=>`تابعنا على ${n}: @aldar.restaurant`,
     cartPageTitle:"سلة طلباتك", cartEmpty:"سلتك فارغة", cartEmptyText:"أضف أطباقاً من القائمة لتبدأ طلبك.",
-    delivery:"🚀 توصيل للمنزل", pickup:"🏠 استلام من الفرع",
-    freeDel:"🎉 مبروك! التوصيل مجاني لطلبك",
+    delivery:" توصيل للمنزل", pickup:" استلام من الفرع",
+    freeDel:" مبروك! التوصيل مجاني لطلبك",
     addForFree:(m:string)=>`أضف ${m} لتحصل على توصيل مجاني`,
-    remove:"🗑️ حذف", clearCart:"إفراغ السلة بالكامل", cartCleared:"أُفرغت السلة", removed:(n:string)=>`حُذف «${n}» من السلة`,
-    subtotal:"المجموع الفرعي", deliveryFee:"رسوم التوصيل", pickupFee:"الاستلام من الفرع", free:"مجاني 🎉", grandTotal:"المجموع الكلي",
+    remove:" حذف", clearCart:"إفراغ السلة بالكامل", cartCleared:"أُفرغت السلة", removed:(n:string)=>`حُذف «${n}» من السلة`,
+    subtotal:"المجموع الفرعي", deliveryFee:"رسوم التوصيل", pickupFee:"الاستلام من الفرع", free:"مجاني ", grandTotal:"المجموع الكلي",
     toCheckout:"متابعة إتمام الطلب ←", continueMenu:"تابع التصفح ←",
     checkoutTitle:"إتمام الطلب", fullName:"الاسم الكامل *", fullNamePh:"مثال: أحمد الشامي",
     phoneNum:"رقم الهاتف *", delAddress:"عنوان التوصيل *", delAddressPh:"الحي، الشارع، رقم البناء، علامة مميزة…",
     payment:"طريقة الدفع", payments:["نقداً عند الاستلام","بطاقة عند الاستلام","بطاقة أونلاين (تجريبي)"],
-    etaDel:"⏱️ التوصيل المتوقع خلال 35 دقيقة من تأكيد الطلب.", etaPick:"⏱️ سيكون طلبك جاهزاً للاستلام من الفرع خلال 20 دقيقة.",
-    errFullName:"أدخل الاسم الكريم", errAddress:"أدخل عنوان التوصيل بالتفصيل", fixFields:"يرجى إكمال الحقول المطلوبة ⚠️",
-    back:"رجوع", confirmOrder:(m:string)=>`تأكيد الطلب ${m} ✓`, orderSummary:"ملخص الطلب",
+    etaDel:" التوصيل المتوقع خلال 35 دقيقة من تأكيد الطلب.", etaPick:" سيكون طلبك جاهزاً للاستلام من الفرع خلال 20 دقيقة.",
+    errFullName:"أدخل الاسم الكريم", errAddress:"أدخل عنوان التوصيل بالتفصيل", fixFields:"يرجى إكمال الحقول المطلوبة ",
+    back:"رجوع", confirmOrder:(m:string)=>`تأكيد الطلب ${m} `, orderSummary:"ملخص الطلب",
     trackTitle:"تتبع الطلب", thanksOrder:"شكراً! استلمنا طلبك",
     onWay:"طلبك في الطريق إليك!", readyPickup:"طلبك جاهز للاستلام!",
-    orderNo:"رقم الطلب", trackNote:"تتقدم الحالة تلقائياً هنا وفي لوحة المتابعة — جرّب الانتظار ثوانيَ وراقبها 👀",
-    openDash:"📊 فتح لوحة المتابعة", noOrderTrack:"لا يوجد طلب لتتبعه بعد", noOrderTrackText:"اطلب أولاً ثم تابع طلبك هنا مباشرة.",
-    dishBack:"عودة إلى القائمة ←", ingredients:"المكونات", doneness:"🥩 درجة الاستواء",
-    donenessOpts:["نصف استواء","متوسط الاستواء","استواء كامل"], extras:"➕ إضافات على ذوقك", removals:"🚫 إزالة مكونات",
-    kitchenNote:"📝 ملاحظات خاصة للمطبخ", kitchenNotePh:"مثال: الصوص على جنب، خبز إضافي، حساسية من السمسم…",
+    orderNo:"رقم الطلب", trackNote:"تتقدم الحالة تلقائياً هنا وفي لوحة المتابعة — جرّب الانتظار ثوانيَ وراقبها ",
+    openDash:" فتح لوحة المتابعة", noOrderTrack:"لا يوجد طلب لتتبعه بعد", noOrderTrackText:"اطلب أولاً ثم تابع طلبك هنا مباشرة.",
+    dishBack:"عودة إلى القائمة ←", ingredients:"المكونات", doneness:" درجة الاستواء",
+    donenessOpts:["نصف استواء","متوسط الاستواء","استواء كامل"], extras:" إضافات على ذوقك", removals:" إزالة مكونات",
+    kitchenNote:" ملاحظات خاصة للمطبخ", kitchenNotePh:"مثال: الصوص على جنب، خبز إضافي، حساسية من السمسم…",
     addToCart:(m:string)=>`إضافة إلى السلة — ${m}`, basePrep:"التحضير الأساسي", related:"قد يعجبك أيضاً",
     favPageTitle:"أطباقي المفضلة", favPageText:"أطباقك المحببة، محفوظة على جهازك.",
     faqEyebrow:"مركز المساعدة", faqTitle:"الأسئلة الشائعة والسياسات",
@@ -414,13 +414,13 @@ export const T = {
       "بياناتك (السلة والمفضلة والطلبات والحجوزات واللغة) تُحفظ محلياً على متصفحك فقط ولا تُرسل إلى أي خادم. يمكنك حذفها في أي وقت بمسح بيانات المتصفح.",
     ],
     home:"الرئيسية",
-    allDishes:"كل الأطباق", exploreCats:"استكشف قائمتنا", exploreText:"خمسة مطابخ في دار واحدة — اختر قسماً واطلب منه.",
-    aboutTeaserTitle:"دار بُنيت على الضيافة", aboutTeaserText:"منذ 1998 والدار تقدّم نكهات شرقية بلمسات عالمية في أجواء خمرية دافئة. اقرأ قصتنا وتعرّف على الشيف.",
-    readStory:"اقرأ قصتنا", reserveCtaTitle:"أمسية في الدار بانتظارك", reserveCtaText:"احجز طاولتك في أقل من دقيقة — صالة أو شرفة أو جلسة عائلية خاصة.",
-    loginTitle:"أهلاً بعودتك", loginText:"سجّل دخولك لتطلب أسرع وتبقى طلباتك وحجوزاتك في مكان واحد. دخول تجريبي يُحفظ على جهازك فقط.",
+    allDishes:"كل الأطباق", exploreCats:"استكشف قائمتنا", exploreText:"اختر القسم اللي بتحبه.",
+    aboutTeaserTitle:"دار بُنيت على الضيافة", aboutTeaserText:"مطبخ عائلي منذ 1998، يقوده اليوم الشيف سامر.",
+    readStory:"اقرأ قصتنا", reserveCtaTitle:"أمسية في الدار بانتظارك", reserveCtaText:"صالة أو شرفة أو جلسة عائلية — الحجز بدقيقة.",
+    loginTitle:"أهلاً بعودتك", loginText:"سجّل دخولك لطلب أسرع. دخول تجريبي على جهازك فقط.",
     loginBtn:"تسجيل الدخول", logout:"تسجيل الخروج", password:"كلمة المرور *", passwordPh:"4 أحرف على الأقل",
-    errPassword:"أدخل كلمة مرور من 4 أحرف على الأقل", loggedInAs:(n:string)=>`مسجّل دخولك باسم ${n} 👋`,
-    loginToast:(n:string)=>`أهلاً بك يا ${n} 🎉 تم تسجيل دخولك`, logoutToast:"تم تسجيل الخروج. نراك قريباً 🌹",
+    errPassword:"أدخل كلمة مرور من 4 أحرف على الأقل", loggedInAs:(n:string)=>`مسجّل دخولك باسم ${n} `,
+    loginToast:(n:string)=>`أهلاً بك يا ${n}  تم تسجيل دخولك`, logoutToast:"تم تسجيل الخروج. نراك قريباً ",
     guestNote:"ليس لديك حساب؟ يمكنك دائماً إتمام الطلب كضيف.", continueGuest:"المتابعة كضيف",
     signedInNote:(n:string)=>`أنت تطلب باسم ${n}، وبياناتك معبّأة مسبقاً.`,
     orWord:"أو", loginForFaster:"سجّل دخولك لدفع أسرع", myAccount:"حسابي",
@@ -565,20 +565,21 @@ export function PageHead({ eyebrow, title, text }:{ eyebrow:string; title:string
     <span className="eyebrow">{eyebrow}</span><h2>{title}</h2>{text && <p>{text}</p>}
   </div></Reveal></div></section>;
 }
-export function DishCard({ d, i=0 }:{ d:Dish; i?:number }) {
+export const plainTag=(s:string)=>s.replace(/^[^\p{L}]+/u,"");
+export function DishCard({ d, i=0, home=false }:{ d:Dish; i?:number; home?:boolean }) {
   const { lang, t, favs, toggleFav, quickAdd } = useStore();
   return <Reveal delay={(i%3)*110}><article className="dish">
     <div className="dish-img-wrap">
       <Link href={`/dish/${d.id}`} aria-label={d.name[lang]}><img src={d.img} alt={d.name[lang]} loading="lazy" /></Link>
-      <div className="badges">{d.tags.map(tag=><span key={tag} className={`badge ${tag==="chef"?"silver":tag==="spicy"?"hot":""}`}>{t.tags[tag]}</span>)}</div>
-      <button className={`fav-btn ${favs.includes(d.id)?"on":""}`} aria-label={t.favTitle} onClick={()=>toggleFav(d)}>{favs.includes(d.id)?"❤️":"🤍"}</button>
+      <div className="badges">{d.tags.map(tag=><span key={tag} className={`badge ${tag==="chef"?"silver":tag==="spicy"?"hot":""}`}>{home?t.tags[tag]:plainTag(t.tags[tag])}</span>)}</div>
+      <button className={`fav-btn ${favs.includes(d.id)?"on":""}`} aria-label={t.favTitle} onClick={()=>toggleFav(d)}><svg className="svg-ico" viewBox="0 0 24 24" fill={favs.includes(d.id)?"currentColor":"none"} stroke="currentColor" strokeWidth="1.8" aria-hidden="true"><path d="M12 20s-7-4.6-9-9a5 5 0 0 1 9-3 5 5 0 0 1 9 3c-2 4.4-9 9-9 9z"/></svg></button>
     </div>
     <div className="dish-body">
       <div className="dish-top"><h3><Link href={`/dish/${d.id}`}>{d.name[lang]}</Link></h3>
         <span className="price">{money(d.price)} <small>{t.perDish}</small></span></div>
       <p className="dish-desc">{d.desc[lang]}</p>
-      <p className="ingredients">🧂 {d.ing[lang]}</p>
-      <div className="dish-meta"><span>⭐ {d.rating.toFixed(1)}</span><span>⏱️ {d.mins} {t.mins}</span><span>🔥 {d.kcal} {t.kcal}</span></div>
+      <p className="ingredients">{d.ing[lang]}</p>
+      <div className="dish-meta"><span>{d.rating.toFixed(1)} / 5</span><span> {d.mins} {t.mins}</span><span> {d.kcal} {t.kcal}</span></div>
       <div className="dish-actions">
         <button className="btn btn-primary" onClick={()=>quickAdd(d)}>{t.quickAdd}</button>
         <Link className="btn btn-ghost" href={`/dish/${d.id}`}>{t.customise}</Link>
@@ -597,23 +598,31 @@ export const optsText = (i:CartItem, lang:Lang, t:Dict) => {
 
 /* ================= Header / Footer ================= */
 const NAV = [
-  ["/","home"],["/menu","menu"],["/reservations","reserve"],["/gallery","gallery"],
-  ["/about","about"],["/reviews","reviews"],["/dashboard","dashboard"],["/contact","contact"],
+  ["/","home"],["/menu","menu"],["/reservations","reserve"],["/about","about"],["/contact","contact"],
 ] as const;
 const DRAWER_NAV = [
-  ["/","home","🏠"],["/menu","menu","🍽️"],["/reservations","reserve","📅"],["/gallery","gallery","🖼️"],
-  ["/about","about","📖"],["/reviews","reviews","⭐"],["/dashboard","dashboard","📊"],
-  ["/favourites","fav","🤍"],["/cart","cart","🧺"],["/login","login","👤"],
-  ["/contact","contact","📞"],["/faq","faq","❓"],["/privacy","privacy","🔒"],["/terms","terms","📜"],
+  ["/","home",""],["/menu","menu",""],["/reservations","reserve",""],["/gallery","gallery",""],
+  ["/about","about",""],["/reviews","reviews",""],["/dashboard","dashboard",""],
+  ["/favourites","fav",""],["/cart","cart",""],["/login","login",""],
+  ["/contact","contact",""],["/faq","faq",""],["/privacy","privacy",""],["/terms","terms",""],
 ] as const;
+
+const Ico=({d}:{d:string})=>(<svg className="svg-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d={d}/></svg>);
+const GlobeIco=()=>(<svg className="svg-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.7 3.8 9S14.5 18.4 12 21c-2.5-2.6-3.8-5.7-3.8-9S9.5 5.6 12 3z"/></svg>);
+const ClocheIco=()=>(<svg className="svg-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" aria-hidden="true"><path d="M4 17h16M5 17a7 7 0 0 1 14 0M12 10V8.5M10.5 8.5h3M3 20h18"/></svg>);
 export function Header() {
   const { lang, t, setLang, favs, cartCount, subtotal, user } = useStore();
   const path = usePathname();
   const [scrolled,setScrolled]=useState(false);
+  const [hidden,setHidden]=useState(false);
   const [open,setOpen]=useState(false);
+  const [drawerQ,setDrawerQ]=useState("");
+  const router=useRouter();
+  const lastY=useRef(0);
   const [langOpen,setLangOpen]=useState(false);
   const langRef = useRef<HTMLDivElement>(null);
-  useEffect(()=>{ const f=()=>setScrolled(window.scrollY>40); f();
+  useEffect(()=>{ const f=()=>{ const y=window.scrollY; setScrolled(y>40);
+      setHidden(y>160 && y>lastY.current+4); if(Math.abs(y-lastY.current)>4) lastY.current=y; }; f();
     window.addEventListener("scroll",f,{passive:true}); return ()=>window.removeEventListener("scroll",f); },[]);
   useEffect(()=>{ setOpen(false); setLangOpen(false); },[path]);
   useEffect(()=>{
@@ -629,56 +638,61 @@ export function Header() {
   const active = (href:string)=> href==="/" ? path==="/" : path.startsWith(href);
   const drawerLabel = (key:string)=> key==="fav" ? t.favTitle : t.nav[key as keyof typeof t.nav];
   return <>
-    <header className={scrolled?"scrolled":""}>
+    <header className={`${scrolled?"scrolled":""} ${hidden&&!open?"header-hidden":""}`}>
       <div className="wrap"><div className="nav">
-        <Link href="/" className="logo"><span className="logo-mark">🍽️</span>
+        <Link href="/" className="logo"><span className="logo-mark"><ClocheIco/></span>
           <span>{t.brand}<small>{t.brandSub}</small></span></Link>
         <nav className="nav-links" aria-label="Main">
           {NAV.map(([href,key])=><Link key={href} href={href} className={active(href)?"active":""}>{t.nav[key]}</Link>)}
         </nav>
         <div className="nav-actions">
-          <div className="lang-wrap" ref={langRef}>
+          <div className="lang-wrap hide-mobile" ref={langRef}>
             <button className="icon-btn" aria-label="Language / اللغة" aria-haspopup="menu" aria-expanded={langOpen}
-              title="Language" onClick={()=>setLangOpen(v=>!v)}>🌐</button>
+              title="Language" onClick={()=>setLangOpen(v=>!v)}><GlobeIco/></button>
             {langOpen && <div className="lang-menu" role="menu">
               <button role="menuitem" className={lang==="en"?"active":""}
-                onClick={()=>{ setLang("en"); setLangOpen(false); }}>English {lang==="en"?"✓":""}</button>
+                onClick={()=>{ setLang("en"); setLangOpen(false); }}>English {lang==="en"?"":""}</button>
               <button role="menuitem" className={lang==="ar"?"active":""}
-                onClick={()=>{ setLang("ar"); setLangOpen(false); }}>العربية {lang==="ar"?"✓":""}</button>
+                onClick={()=>{ setLang("ar"); setLangOpen(false); }}>العربية {lang==="ar"?"":""}</button>
             </div>}
           </div>
-          <Link className="icon-btn" href="/login" aria-label={user?t.myAccount:t.nav.login} title={user?user.name:t.nav.login}>👤</Link>
-          <Link className="icon-btn" href="/favourites" aria-label={t.favTitle} title={t.favTitle}>🤍{favs.length>0&&<span className="count-badge">{favs.length}</span>}</Link>
-          <Link className="icon-btn" href="/cart" aria-label={t.cartTitle} title={t.cartTitle}>🧺{cartCount>0&&<span className="count-badge">{cartCount}</span>}</Link>
+          <Link className="icon-btn hide-mobile" href="/login" aria-label={user?t.myAccount:t.nav.login} title={user?user.name:t.nav.login}><Ico d="M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM4 20c1.5-3.5 4.5-5 8-5s6.5 1.5 8 5"/></Link>
+          <Link className="icon-btn hide-mobile" href="/favourites" aria-label={t.favTitle} title={t.favTitle}><Ico d="M12 20s-7-4.6-9-9a5 5 0 0 1 9-3 5 5 0 0 1 9 3c-2 4.4-9 9-9 9z"/>{favs.length>0&&<span className="count-badge">{favs.length}</span>}</Link>
+          <Link className="icon-btn hide-mobile" href="/cart" aria-label={t.cartTitle} title={t.cartTitle}><Ico d="M4 5h2l2.4 11h9.8L20 8H7M9 20a1 1 0 1 0 0-2 1 1 0 0 0 0 2zM17 20a1 1 0 1 0 0-2 1 1 0 0 0 0 2z"/>{cartCount>0&&<span className="count-badge">{cartCount}</span>}</Link>
           <button className="icon-btn burger" aria-label={open?"Close menu":"Open menu"} aria-expanded={open}
-            onClick={()=>setOpen(v=>!v)}>{open?"✕":"☰"}</button>
+            onClick={()=>setOpen(v=>!v)}>{open?"✕":<svg className="svg-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>}</button>
         </div>
       </div></div>
     </header>
     {open && <div className="drawer-overlay" onClick={()=>setOpen(false)} />}
     <aside className={`side-drawer ${open?"open":""}`} aria-hidden={!open}>
       <div className="drawer-top">
-        <Link href="/" className="logo" onClick={()=>setOpen(false)}><span className="logo-mark">🍽️</span>
+        <Link href="/" className="logo" onClick={()=>setOpen(false)}><span className="logo-mark"><ClocheIco/></span>
           <span>{t.brand}<small>{t.brandSub}</small></span></Link>
         <button className="icon-btn" aria-label="Close menu" onClick={()=>setOpen(false)}>✕</button>
       </div>
       {user && <p className="drawer-user">{t.loggedInAs(user.name)}</p>}
+      <form className="drawer-search" onSubmit={e=>{e.preventDefault(); setOpen(false);
+        router.push(drawerQ.trim()?`/menu?q=${encodeURIComponent(drawerQ.trim())}`:"/menu");}}>
+        <input value={drawerQ} onChange={e=>setDrawerQ(e.target.value)} placeholder={t.searchPh} aria-label={t.searchPh} />
+        <button type="submit">{t.apply}</button>
+      </form>
       <nav className="drawer-links" aria-label="Side menu">
         {DRAWER_NAV.map(([href,key,ico])=>
           <Link key={href} href={href} className={active(href)?"active":""} onClick={()=>setOpen(false)}>
-            <span aria-hidden="true">{ico}</span>{drawerLabel(key)}
+            {drawerLabel(key)}
             {href==="/cart"&&cartCount>0&&<span className="count-badge inline">{cartCount}</span>}
             {href==="/favourites"&&favs.length>0&&<span className="count-badge inline">{favs.length}</span>}
           </Link>)}
       </nav>
       <div className="drawer-foot">
-        <span>🌐</span>
+        <GlobeIco/>
         <button className={lang==="en"?"active":""} onClick={()=>setLang("en")}>English</button>
         <button className={lang==="ar"?"active":""} onClick={()=>setLang("ar")}>العربية</button>
       </div>
     </aside>
     {cartCount>0 && !path.startsWith("/cart") && !path.startsWith("/checkout") &&
-      <Link className="float-cart" href="/cart">🧺 {t.cartTitle} ({cartCount}) — {money(subtotal)}</Link>}
+      <Link className="float-cart" href="/cart">{t.cartTitle} ({cartCount}) — {money(subtotal)}</Link>}
     <ToTop />
   </>;
 }
@@ -693,11 +707,11 @@ export function Footer() {
   return <footer><div className="wrap">
     <div className="footer-grid">
       <div>
-        <Link href="/" className="logo"><span className="logo-mark">🍽️</span><span>{t.brand}<small>{t.brandSub}</small></span></Link>
+        <Link href="/" className="logo"><span className="logo-mark"><ClocheIco/></span><span>{t.brand}<small>{t.brandSub}</small></span></Link>
         <p>{t.footerAbout}</p>
         <div className="socials">
-          {[["📸","Instagram"],["📘","Facebook"],["🐦","X"],["▶️","YouTube"]].map(([ico,name])=>
-            <button key={name} className="icon-btn" aria-label={name} title={name} onClick={()=>toast(t.socialToast(name))}>{ico}</button>)}
+          {[["","Instagram"],["","Facebook"],["","X"],["","YouTube"]].map(([ico,name])=>
+            <button key={name} className="social-link" aria-label={name} title={name} onClick={()=>toast(t.socialToast(name))}>{name}</button>)}
         </div>
       </div>
       <div><h4>{t.quickLinks}</h4><div className="footer-links">
@@ -714,7 +728,7 @@ export function Footer() {
       </div></div>
       <div><h4>{t.newsletter}</h4><p>{t.newsletterText}</p>
         <Newsletter />
-        <p style={{marginTop:16}}>{t.hoursShort}<br/>📞 <span dir="ltr">+90 555 123 45 67</span></p>
+        <p style={{marginTop:16}}>{t.hoursShort}<br/><span dir="ltr">+90 555 123 45 67</span></p>
       </div>
     </div>
     <div className="footer-bottom">© {new Date().getFullYear()} {t.rights}<br/><b>{t.crafted}</b></div>
@@ -762,7 +776,7 @@ export function ReservationForm(){
       {errors.name&&<span className="err">{errors.name}</span>}</div>
     <div className="field full"><label>{t.seating}</label><div className="area-options">
       {AREAS.map(a=><button key={a.key} type="button" className={`area-opt ${form.area===a.key?"active":""}`}
-        onClick={()=>setForm({...form,area:a.key})}><span className="ico">{a.ico}</span>{a.name[lang]}<small>{a.hint[lang]}</small></button>)}
+        onClick={()=>setForm({...form,area:a.key})}>{a.name[lang]}<small>{a.hint[lang]}</small></button>)}
     </div></div>
     <div className="field"><label>{t.phone}</label>
       <input value={form.phone} onChange={e=>setForm({...form,phone:e.target.value})} placeholder="05xx xxx xx xx" inputMode="tel" />
@@ -827,7 +841,7 @@ export function GalleryGrid(){
     {lb!==null && <div className="modal-wrap">
       <div className="overlay" onClick={()=>setLb(null)} />
       <div className="modal" style={{padding:22}}>
-        <button className="close-x" onClick={()=>setLb(null)} aria-label="Close">✕</button>
+        <button className="close-x" onClick={()=>setLb(null)} aria-label="Close"></button>
         <img className="lightbox-img" src={GALLERY[lb].img} alt={GALLERY[lb].cap[lang]} />
         <div className="lb-nav">
           <button className="mini-btn" onClick={()=>setLb((lb-1+GALLERY.length)%GALLERY.length)}>‹</button>
@@ -843,7 +857,7 @@ export function ReviewsBox(){
     return ()=>clearInterval(id); },[]);
   const r=REVIEWS[idx];
   return <Reveal variant="zoom"><div className="review-box">
-    <div className="stars">{"★".repeat(r.stars)}</div>
+    
     <p className="review-text">“{r.text[lang]}”</p>
     <div className="review-who"><b style={{color:"#fff"}}>{r.who[lang]}</b> — {r.role[lang]}</div>
     <div className="review-nav">
@@ -880,19 +894,19 @@ export function DashboardGrid(){
     <Reveal variant="from-right"><div className="dash-card">
       <h3>{t.myOrders}</h3><p className="sub">{t.ordersCount(orders.length)}</p>
       {orders.length===0
-        ? <div className="empty" style={{padding:36}}><div className="big">🍽️</div><p>{t.noOrders}</p>
-            <Link className="btn btn-primary" href="/menu">{t.browseMenu}</Link></div>
+        ? <div className="empty" style={{padding:36}}><p>{t.noOrders}</p>
+            <Link className="btn btn-primary" href="/menu">{t.browseMenuPlain}</Link></div>
         : orders.map(o=><OrderCard key={o.id} o={o} />)}
     </div></Reveal>
     <Reveal variant="from-left"><div className="dash-card">
       <h3>{t.myRes}</h3><p className="sub">{t.resCount(reservations.length)}</p>
       {reservations.length===0
-        ? <div className="empty" style={{padding:36}}><div className="big">🪑</div><p>{t.noRes}</p>
+        ? <div className="empty" style={{padding:36}}><p>{t.noRes}</p>
             <Link className="btn btn-primary" href="/reservations">{t.bookTable}</Link></div>
         : reservations.map(r=><div className="record" key={r.id}>
             <div className="record-head"><b>{t.confCode} {r.id}</b><span className="status-pill">{t.confirmedPill}</span></div>
-            <p>👤 {r.name} • 👥 {r.guests} {t.guestsWord}<br/>📅 {r.date} — 🕐 {fmtTime(r.time,lang)}<br/>
-              📍 {AREAS.find(a=>a.key===r.area)?.name[lang]}</p>
+            <p>{r.name} • {r.guests} {t.guestsWord}<br/>{r.date} — {fmtTime(r.time,lang)}<br/>
+               {AREAS.find(a=>a.key===r.area)?.name[lang]}</p>
             <button className="mini-btn danger" onClick={()=>{cancelReservation(r.id); toast(t.resCancelled);}}>{t.cancelRes}</button>
           </div>)}
     </div></Reveal>
@@ -904,15 +918,15 @@ export function CartItems(){
   const { lang, t, cart, setCart, toast } = useStore();
   const setQty=(key:string,qty:number)=>setCart(qty<=0?cart.filter(i=>i.key!==key)
     :cart.map(i=>i.key===key?{...i,qty}:i));
-  if(!cart.length) return <div className="empty"><div className="big">🧺</div>
+  if(!cart.length) return <div className="empty">
     <h3>{t.cartEmpty}</h3><p>{t.cartEmptyText}</p>
-    <Link className="btn btn-primary" href="/menu">{t.browseMenu}</Link></div>;
+    <Link className="btn btn-primary" href="/menu">{t.browseMenuPlain}</Link></div>;
   return <div>
     {cart.map(i=>{ const d=DISHES.find(x=>x.id===i.dishId); const nm=d?.name[lang]??"";
       return <div className="cart-item" key={i.key}>
         <img src={i.img} alt={nm} />
         <div style={{flex:1}}><h4>{nm}</h4>
-          <p className="opts">{optsText(i,lang,t)}{i.note?` • 📝 ${i.note}`:""}</p>
+          <p className="opts">{optsText(i,lang,t)}{i.note?` •  ${i.note}`:""}</p>
           <div style={{display:"flex",justifyContent:"space-between",alignItems:"center",gap:8,flexWrap:"wrap"}}>
             <span className="qty">
               <button aria-label="-" onClick={()=>setQty(i.key,i.qty-1)}>−</button>
@@ -995,32 +1009,32 @@ export function TrackingView({ id }:{ id:string|null }){
   const { lang, t, orders } = useStore();
   const now=useNow();
   const order=useMemo(()=>orders.find(o=>o.id===id)??orders[0]??null,[orders,id]);
-  if(!order) return <div className="empty"><div className="big">🛵</div>
+  if(!order) return <div className="empty">
     <h3>{t.noOrderTrack}</h3><p>{t.noOrderTrackText}</p>
-    <Link className="btn btn-primary" href="/menu">{t.browseMenu}</Link></div>;
+    <Link className="btn btn-primary" href="/menu">{t.browseMenuPlain}</Link></div>;
   const st=orderStage(order,now);
   const stages=order.mode==="delivery"?t.stages:t.stagesPickup;
   const name=(i:CartItem)=>DISHES.find(d=>d.id===i.dishId)?.name[lang]??"";
   return <div className="panel" style={{maxWidth:760,marginInline:"auto"}}>
     <div className="track-hero">
-      <span className="big-ico">{st===0?"🧾":st===1?"👨‍🍳":order.mode==="delivery"?"🛵":"🎉"}</span>
+      
       <h3 style={{color:"#fff",fontSize:"2rem",margin:"8px 0"}}>
         {st===2?(order.mode==="delivery"?t.onWay:t.readyPickup):t.thanksOrder}</h3>
       <p style={{color:"var(--silver-2)"}}>{t.orderNo} <span className="code-pill">{order.id}</span> • {order.name}</p>
     </div>
     <div className="progress" style={{height:12}}><i style={{width:`${(st+1)*33.33}%`}} /></div>
     <div className="steps" style={{fontSize:".95rem"}}>
-      {stages.map((s,i)=><span key={s} className={st>=i?"on":""}>{st>=i?"✓ ":"• "}{s}</span>)}
+      {stages.map((s,i)=><span key={s} className={st>=i?"on":""}>{st>=i?" ":"• "}{s}</span>)}
     </div>
     <div className="record" style={{marginTop:24}}>
       <p style={{margin:0}}>{order.items.map(i=>`${name(i)} ×${i.qty}`).join(lang==="ar"?"، ":", ")}<br/>
-        {order.mode==="delivery"?`🚀 ${order.address}`:`🏠 ${t.addressVal}`}<br/>
-        💳 {t.payments[order.payment]} • {t.totalWord} <b style={{color:"#fff"}}>{money(order.total)}</b></p>
+        {order.mode==="delivery"?` ${order.address}`:` ${t.addressVal}`}<br/>
+         {t.payments[order.payment]} • {t.totalWord} <b style={{color:"#fff"}}>{money(order.total)}</b></p>
     </div>
     <p style={{color:"var(--silver-3)",textAlign:"center",fontSize:".92rem"}}>{t.trackNote}</p>
     <div style={{display:"flex",gap:10,flexWrap:"wrap"}}>
       <Link className="btn btn-primary" style={{flex:1}} href="/dashboard">{t.openDash}</Link>
-      <Link className="btn btn-ghost" href="/menu">{t.browseMenu}</Link>
+      <Link className="btn btn-ghost" href="/menu">{t.browseMenuPlain}</Link>
     </div>
   </div>;
 }

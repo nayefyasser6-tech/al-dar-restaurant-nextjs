@@ -9,7 +9,7 @@ export default function ReviewsPage() {
       <div className="dishes" style={{ marginTop: 40 }}>
         {REVIEWS.map((r, i) => <Reveal key={i} delay={(i % 3) * 110}>
           <article className="dish"><div className="dish-body">
-            <div className="stars">{"★".repeat(r.stars)}</div>
+            
             <p className="dish-desc" style={{ fontSize: "1.02rem" }}>“{r.text[lang]}”</p>
             <div className="review-who"><b style={{ color: "#fff" }}>{r.who[lang]}</b> — {r.role[lang]}</div>
           </div></article></Reveal>)}
