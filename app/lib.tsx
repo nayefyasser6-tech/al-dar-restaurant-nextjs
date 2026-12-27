@@ -276,7 +276,7 @@ export const T = {
       "We deliver across the city within 35 minutes on average. Delivery costs $3 and is free for orders over $60. Your food arrives hot in thermal packaging that keeps every dish as it left our kitchen.",
       "Reservations can be cancelled free of charge up to two hours before the time, from your dashboard. Delivery orders can be cancelled before preparation begins, with a full refund within 3 business days.",
       "Is there parking? Yes, free private parking beside the restaurant. Do you host events? Gladly — private family lounges seat up to 30 guests. Vegetarian options? Yes, look for the Vegetarian badge on the menu.",
-      "Your data (cart, favourites, orders, reservations and language) is stored locally in your browser only and is never sent to a server. You can delete it anytime by clearing your browser data.",
+      "Your data (cart, favourites, orders and reservations) is stored locally in your browser only and is never sent to a server. You can delete it anytime by clearing your browser data.",
     ],
     home:"Home",
     allDishes:"All Dishes", exploreCats:"Explore our menu", exploreText:"Choose a section.",
@@ -291,7 +291,7 @@ export const T = {
     orWord:"or", loginForFaster:"Log in for faster checkout", myAccount:"My account",
     privacyTitle:"Privacy Policy", privacyText:"How Al Dar handles your data on this website.",
     privacyBody:[
-      ["What we store","Your cart, favourites, orders, reservations, language choice and demo login are stored locally in your browser (localStorage) so the site works across pages. Nothing is sent to a server."],
+      ["What we store","Your cart, favourites, orders, reservations and demo login are stored locally in your browser (localStorage) so the site works across pages. Nothing is sent to a server."],
       ["What we never do","We never sell your data, never track you across other websites, and never ask for real payment details on this demo website."],
       ["Your control","You can delete everything at any time by clearing your browser site data. Logging out removes your saved demo account from this device."],
       ["Contact","Questions about privacy? Write to us from the Contact page or at hello@aldar.example and we will reply during opening hours."],
@@ -411,7 +411,7 @@ export const T = {
       "نوصل داخل المدينة خلال 35 دقيقة وسطياً. رسوم التوصيل 3 دولارات، ومجانية للطلبات فوق 60 دولاراً. يصلك الطلب ساخناً في عبوات حرارية تحافظ على جودة الطبق كما في المطعم.",
       "يمكن إلغاء الحجز مجاناً حتى ساعتين قبل الموعد من لوحة المتابعة. طلبات التوصيل يمكن إلغاؤها قبل بدء التحضير، ويُعاد المبلغ كاملاً خلال 3 أيام عمل.",
       "هل توجد مواقف؟ نعم، موقف خاص مجاني بجوار المطعم. هل تستقبلون المناسبات؟ بكل سرور، لدينا جلسات عائلية خاصة تتسع حتى 30 ضيفاً. هل توجد خيارات نباتية؟ نعم، ابحث عن علامة «نباتي» في القائمة.",
-      "بياناتك (السلة والمفضلة والطلبات والحجوزات واللغة) تُحفظ محلياً على متصفحك فقط ولا تُرسل إلى أي خادم. يمكنك حذفها في أي وقت بمسح بيانات المتصفح.",
+      "بياناتك (السلة والمفضلة والطلبات والحجوزات) تُحفظ محلياً على متصفحك فقط ولا تُرسل إلى أي خادم. يمكنك حذفها في أي وقت بمسح بيانات المتصفح.",
     ],
     home:"الرئيسية",
     allDishes:"كل الأطباق", exploreCats:"استكشف قائمتنا", exploreText:"اختر القسم اللي بتحبه.",
@@ -426,7 +426,7 @@ export const T = {
     orWord:"أو", loginForFaster:"سجّل دخولك لدفع أسرع", myAccount:"حسابي",
     privacyTitle:"سياسة الخصوصية", privacyText:"كيف يتعامل مطعم الدار مع بياناتك على هذا الموقع.",
     privacyBody:[
-      ["ماذا نخزّن","سلتك ومفضلاتك وطلباتك وحجوزاتك ولغتك ودخولك التجريبي تُحفظ محلياً في متصفحك حتى يعمل الموقع بين الصفحات. لا يُرسل أي شيء إلى خادم."],
+      ["ماذا نخزّن","سلتك ومفضلاتك وطلباتك وحجوزاتك ودخولك التجريبي تُحفظ محلياً في متصفحك حتى يعمل الموقع بين الصفحات. لا يُرسل أي شيء إلى خادم."],
       ["ماذا لا نفعل أبداً","لا نبيع بياناتك، ولا نتتبّعك في مواقع أخرى، ولا نطلب بيانات دفع حقيقية على هذا الموقع التجريبي."],
       ["تحكّمك الكامل","يمكنك حذف كل شيء في أي وقت بمسح بيانات الموقع من المتصفح. وتسجيل الخروج يزيل حسابك التجريبي من هذا الجهاز."],
       ["تواصل معنا","أسئلة عن الخصوصية؟ راسلنا من صفحة التواصل أو على hello@aldar.example وسنرد خلال ساعات العمل."],
@@ -495,8 +495,10 @@ export function StoreProvider({ children }:{ children:React.ReactNode }) {
   const t = T[lang] as Dict;
 
   useEffect(() => {
-    const saved = load<Lang>("dar-lang","en");
-    if (saved==="ar"||saved==="en") setLangState(saved);
+    // English is always the default on a fresh visit. Arabic is session-only:
+    // ignore and clear any language saved by older versions.
+    try { localStorage.removeItem("dar-lang"); } catch {}
+    setLangState("en");
     setFavs(load("dar-favs",[])); setCart(load("dar-cart",[]));
     setOrders(load("dar-orders",[])); setReservations(load("dar-reservations",[]));
     setUser(load<User|null>("dar-user",null));
@@ -506,8 +508,7 @@ export function StoreProvider({ children }:{ children:React.ReactNode }) {
     document.documentElement.lang = lang;
     document.documentElement.dir = lang==="ar" ? "rtl" : "ltr";
     document.title = lang==="ar" ? "مطعم الدار | تجربة طعام فاخرة" : "Al Dar Restaurant | A Fine Dining Experience";
-    if (ready) save("dar-lang", lang);
-  }, [lang, ready]);
+  }, [lang]);
   useEffect(() => { if (ready) save("dar-favs", favs); }, [favs, ready]);
   useEffect(() => { if (ready) save("dar-cart", cart); }, [cart, ready]);
   useEffect(() => { if (ready) save("dar-orders", orders); }, [orders, ready]);
